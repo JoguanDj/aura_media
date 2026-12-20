@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171D28"/>
+      <stop offset="100%" stop-color="#0B1018"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#35DCC8"/>
+      <stop offset="100%" stop-color="#7A86FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2EC6B2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2EC6B2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#2EC6B2" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#bg)"/>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#glow)"/>
+  <rect x="32.5" y="32.5" width="447" height="447" rx="111.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <g filter="url(#soft)">
+    <circle cx="256" cy="256" r="150" fill="none" stroke="url(#brand)" stroke-width="14"/>
+    <circle cx="256" cy="256" r="112" fill="none" stroke="#7A86FF" stroke-opacity="0.32" stroke-width="6"/>
+    <circle cx="256" cy="256" r="76" fill="none" stroke="#2EC6B2" stroke-opacity="0.22" stroke-width="5"/>
+    <path d="M150 256 C168 256 176 214 194 214 C212 214 214 298 232 298 C250 298 248 176 266 176 C284 176 284 336 302 336 C320 336 322 214 340 214 C354 214 358 256 362 256" fill="none" stroke="url(#brand)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="150" cy="256" r="10" fill="#35DCC8"/>
+    <circle cx="362" cy="256" r="10" fill="#7A86FF"/>
+  </g>
+</svg>

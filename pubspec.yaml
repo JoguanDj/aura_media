@@ -1,0 +1,50 @@
+name: aura_media
+description: "Centro multimedia para descarga, conversión y reproducción de audio local."
+license: MIT
+publish_to: 'none'
+version: 0.3.0+12
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audio_service: ^0.18.0
+  file_picker: ^8.3.7
+  media_kit: ^1.2.6
+  media_kit_libs_audio: ^1.0.7
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  material_ui: ^1.12.0
+  audiotags: ^1.4.5
+  shared_preferences: ^2.5.6
+  uuid: ^4.7.0
+  http: ^1.6.0
+  media_kit_libs_windows_audio: ^1.0.9
+  youtube_explode_dart: ^3.1.0
+  ffmpeg_kit_flutter_new_audio: ^3.0.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.5.1
+  permission_handler: 12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# Copia local de audiotags 1.4.5 sin el plugin Kotlin antiguo (KGP).
+# Flutter 3.50 con AGP 9 avisa si un plugin aplica `kotlin-android`;
+# esta versión usa el Kotlin integrado que Flutter aplica automáticamente.
+dependency_overrides:
+  audiotags:
+    path: third_party/audiotags
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
+  fonts:
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/Sora-Regular.ttf
